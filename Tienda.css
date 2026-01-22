@@ -1,0 +1,225 @@
+header{
+    background-color: rgb(224, 151, 40);
+     color: #000000;
+     text-align: center;
+     padding: 30px 10px;
+ }
+ /* Barra de navegacion */
+nav ul{
+    list-style: none;
+    background-color: rgb(248, 161, 0);
+    margin: 10px;
+    padding: 10px;
+    overflow: hidden;
+    display :flex ;
+    justify-content: center;
+}
+
+nav {
+    background-color: #000000;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #000000;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+:root {
+    --bg: #0f0f0f;
+    --card: #111;
+    --accent: #d4af37;
+    --text: #f5f5f5;
+    --muted: #bdbdbd;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: black;
+    color: gold;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 28px;
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(2, 1, 1, 0.02) rgba(0, 0, 0, 0.12));
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 6px 24px rgba(255, 238, 0, 0.993);
+}
+.logo{
+    background-color: rgb(10, 8, 8);
+border: 1px solid #110a0a;
+border-radius: 10px;
+padding: 20px;
+max-width: 300px;
+box-shadow: 0 4px 8px #000000;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+justify-content: center;
+}
+
+.logo img:hover {
+    transform: scale(1.05); /* Aumenta un poco el tamaño */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4)
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+.header {
+    background-image: url('img/Gleasons.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 300px; /* Altura de la imagen */
+}
+
+/* Estilo general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+}
+ 
+.guantes-img {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    width: 300px;
+}
+
+.guantes-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 20px;
+}
+.guantes{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 300px;
+    box-shadow: 0 4px 8px #000000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    justify-content: center;
+    }
+    .guantes{
+        color: #740000;
+     }
+
+
+    .guantes img:hover {
+        transform: scale(1.05); /* Aumenta un poco el tamaño */
+        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.4)
+        black
+        #000000
+    }
+
+    .guantes-2{
+        background-color: rgb(255, 255, 255);
+        border: 1px solid #ffffff;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 300px;
+        box-shadow: 0 4px 8px #000000;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        justify-content: center;
+        margin-top: -29%;
+        margin-left: auto;
+        }
+    
+        .guantes-2 img:hover {
+            transform: scale(1.05); /* Aumenta un poco el tamaño */
+            box-shadow: 0 4px 12px rgba(255, 255, 255, 0.4)
+            
+        }
+
+        .guantes-2{ 
+          color: #740000;
+            
+        }
+
+        .botas{
+            background-color: rgb(255, 255, 255);
+            border: 1px solid #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 300px;
+            box-shadow: 0 4px 8px #000000;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            justify-content: center;
+            }
+
+            .botas{ 
+                color: #740000;
+                  
+              }
+
+              .botas-2{
+                background-color: rgb(255, 255, 255);
+                border: 1px solid #ffffff;
+                border-radius: 10px;
+                padding: 20px;
+                max-width: 300px;
+                box-shadow: 0 4px 8px #000000;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                justify-content: center;
+                margin-top: -29%;
+        margin-left: auto;
+                }
+
+                .botas-2{ 
+                    color: #740000;
+                      
+                  }
+
+                  .proteina{
+                    background-color: rgb(255, 255, 255);
+                    border: 1px solid #ffffff;
+                    border-radius: 10px;
+                    padding: 20px;
+                    max-width: 300px;
+                    box-shadow: 0 4px 8px #000000;
+                    transition: transform 0.3s ease, box-shadow 0.3s ease;
+                    justify-content: center;
+                    margin-top: -29%;
+            margin-left: auto;
+                    }
+
+                    .proteina{ 
+                        color: #740000;
+                        margin-top: auto;
+                       margin-right: auto;
+                      }
+    
